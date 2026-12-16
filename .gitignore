@@ -17,3 +17,14 @@ docs/
 # Editor and OS noise
 .DS_Store
 .idea/
+
+# Web workbench & QA artifacts
+web/node_modules/
+web/dist/
+.wrangler/
+video_work/
+qa_shots/
+CODEX_UI_BRIEF.md
+
+scripts/qa_live_prod.py
+
